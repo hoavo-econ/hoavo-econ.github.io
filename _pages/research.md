@@ -5,7 +5,7 @@ permalink: /research/
 author_profile: true
 ---
 ## Job Market Paper: 
-“Household Decision-making and Women´s Labor Market Participation in a Developing Economy.” (Accepted, Journal of Development Studies, with Radchenko, N.). [Download](/files/Job market Paper - Hanna Hoa Vo.pdf) 
+“Household Decision-making and Women´s Labor Market Participation in a Developing Economy.” (R&R, Journal of Development Studies, with Radchenko, N.). [Download](/files/Job market Paper - Hanna Hoa Vo.pdf) 
 - <details markdown="1"><summary>Abstract</summary> 
 “Female labor force participation remains persistently low in many developing economies despite rising education and income levels. This paper investigates how intra-household decision-making over a wife’s employment can shape her labor market participation when social norms impose costs on woman’s employment. We provide a conceptual framework that outlines the trade-off between the household’s economic surplus and the non-monetary cost of the wife working, i.e. deviations from prevalent social norms. Using this framework, we distinguish between two household patterns: one that discourages women’s work, and one that empowers women to work, and where the wife has greater relative decision-making power. Using the Indonesian panel survey, we empirically test the model by examining the link between a woman’s decision-making patterns and her employment in the labor market. Using a probit model, we find that on average, the greater the wife’s involvement in the decision, the higher her likelihood of being employed, after controlling for individual and household characteristics and including time and regional fixed effects. These findings support the model of household behavior that discourage women’s employment, revealing the prevalence of the husband’s disutility from his wife’s work over her own preferences. Moreover, they suggest that the non-monetary cost of her employment plays a more significant role than the income effect in shaping these outcomes. The results from a dynamic analysis also highlight the persistence of social norms surrounding Indonesian women’s labor supply, both over time and across cohorts.”
 
@@ -23,9 +23,9 @@ Bargaining power within households influences decision-making, resource allocati
 Addressing the limitations of current metrics, this paper proposes a data distribution based bargaining power index and highlights underlying deviations from predominant social norms. By analyzing how individuals conform to or diverge from normative decision-making patterns, this approach captures variations in agency, power, and constraint within the household. Ultimately, this provides a more rigorous tool for examining how gendered power structures and social norms intersect to shape women's labor supply.”
 
  “Reproducible and Robust by Design: The Reproducibility and Robustness of Social Science Research by Method and Field" [Meta-paper] (with Brodeur, Abel, et al.), Working Paper. Institute for Replication I4R. 
+ [Link](https://www.i4replication.org/)*.
 
-
-”Spousal Job Loss and Women’s Employment Responses in the U.S”.
+”Spousal Job Loss and Women’s Employment Responses in the U.S”.  
 
 "Socioeconomic Gaps in Menopause Care Among Older Women in the U.S.".
 
