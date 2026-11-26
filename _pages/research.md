@@ -22,9 +22,12 @@ author_profile: true
 Bargaining power within households influences decision-making, resource allocation, and individual well-being.
 Addressing the limitations of current metrics, this paper proposes a data distribution based bargaining power index and highlights underlying deviations from predominant social norms. By analyzing how individuals conform to or diverge from normative decision-making patterns, this approach captures variations in agency, power, and constraint within the household. Ultimately, this provides a more rigorous tool for examining how gendered power structures and social norms intersect to shape women's labor supply.”
 
+ “Reproducible and Robust by Design: The Reproducibility and Robustness of Social Science Research by Method and Field" [Meta-paper] (with Brodeur, Abel, et al.), Working Paper. Institute for Replication I4R. 
+
+
 ”Spousal Job Loss and Women’s Employment Responses in the U.S”.
 
-"Socioeconomic Gaps in Menopause Care Among Older Women".
+"Socioeconomic Gaps in Menopause Care Among Older Women in the U.S.".
 
 
 ## Other Publication: 
